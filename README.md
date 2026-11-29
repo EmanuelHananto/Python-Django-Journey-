@@ -17,7 +17,7 @@ There will be uploaded modules based on each section in Udemy course. I will inc
 - [x] Section 4: Templates & Static Files
 - [x] Section 5: Course Project: Building a Blog - The Basics
 - [x] Section 6: Data & Models
-- [ ] Section 7: Admin
+- [X] Section 7: Admin
 - [ ] Section 8: Relationships
 - [ ] Section 9: Course Project - Building a Blog: Data & Models
 - [ ] Section 10: Forms
