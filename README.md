@@ -20,7 +20,7 @@ There will be uploaded modules based on each section in Udemy course. I will inc
 - [X] Section 7: Admin
 - [x] Section 8: Relationships
 - [x] Section 9: Course Project - Building a Blog: Data & Models
-- [ ] Section 10: Forms
+- [x] Section 10: Forms
 - [ ] Section 11: Class Views
 - [ ] Section 12: File Uploads
 - [ ] Section 13: Sessions
